@@ -1,11 +1,9 @@
 <p align="center">
-  <a href="https://github.com/vertgroupbrasil">
-   <img src="https://github.com/user-attachments/assets/68309a31-0507-4f66-aa2b-2cfa766f22fd" alt="Logo">
+  <a href="https://www.vertgroup.com.br">
+    <img src="assets/vert-banner.jpg" alt="Vert Group" width="100%">
   </a>
+</p>
 
-  <h3 align="center">Vert Group</h3>
-
-  <p align="center">
-    guiar processos. construir negócios. juntos.
-  </p>
+<p align="center">
+  guiar processos. construir negócios. juntos.
 </p>
